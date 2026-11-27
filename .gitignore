@@ -1,0 +1,7 @@
+*.out
+*.vscode
+*.swp
+*.o
+**/*.o
+**/*.a
+minishell
